@@ -1,7 +1,9 @@
+// FROZEN 14 Nov 2026: Kanji Cards is frozen. The list is now edited in
+// Language drills/ja/kanji-seen.js (the Japanese drill app reads it there).
+// This copy stays as it was on that day; don't edit it.
+//
 // Kanji seen in the Japanese class materials (11 Nov 2026, agreed with
-// Andrew). Kanji Cards and the Japanese drill app both mark these - Cards
-// reads this file; the drill app gets a copy through
-// Language drills/tools/kanji/make-kanji-500.js. Edit it here, then run that.
+// Andrew).
 //
 // "Seen in teaching", not "taught": a lighter mark than a word's taught tag.
 // One set overall for now, not per lesson (Andrew: no worrying about first,
